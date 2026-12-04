@@ -2,7 +2,7 @@
 # trong veterinary-clinic-backend/) - moi tien trinh la mot repo doc lap.
 # Worker deploy tach roi backend de co the scale rieng va restart ma khong dut request.
 
-FROM node:22-alpine AS build
+FROM --platform=$BUILDPLATFORM node:22-alpine AS build
 WORKDIR /app
 
 COPY package.json package-lock.json ./
