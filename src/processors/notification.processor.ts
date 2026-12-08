@@ -34,7 +34,7 @@ export class NotificationProcessor extends WorkerHost {
     if (mode === 'log') {
       this.logger.log(`[log] -> ${recipientPhone}: ${message}`);
     } else {
-      // Cho nha cung cap that (Zalo ZNS / SMS brandname). Chua noi o day vi worker
+      // Cho nha cung cap that (Email / SMS brandname). Chua noi o day vi worker
       // chua co thong tin dang nhap cua nha cung cap - xem apps/veterinary-clinic-backend
       // modules/notification/infrastructure/providers/ da co san adapter.
       throw new Error(`Chua noi nha cung cap "${mode}" trong worker - hien chi ho tro che do log`);
