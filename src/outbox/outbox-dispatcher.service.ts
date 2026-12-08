@@ -16,7 +16,7 @@ interface OutboxRow {
 const BATCH_SIZE = 50;
 
 /**
- * Cac loai su kien co nguoi nhan la KHACH HANG qua SMS/Email.
+ * Cac loai su kien co nguoi nhan la KHACH HANG qua Email.
  *
  * Bang outbox chua ca nhung su kien noi bo (`INVENTORY_LOW_STOCK`, `VACCINATION_DUE`...)
  * ma nguoi nhan la NHAN VIEN - nhung su kien do duoc backend ghi thang vao
